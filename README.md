@@ -5,7 +5,8 @@ Frontend for **SmartEMI**, a fintech SaaS web application that helps users analy
 This project provides a modern dashboard UI with charts, reports, authentication, and AI insights.
 
 ---
-
+## Live Application
+https://smart-emi-frontend.vercel.app
 # 🚀 Features
 
 ## Authentication UI
